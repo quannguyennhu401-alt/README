@@ -9,9 +9,9 @@
 ## 🙋 About me
 
 - 🎓 Mình là **Nguyễn Như Quân**, sinh viên năm cuối ngành **Kỹ thuật Điều khiển & Tự động hóa**, **Trường Đại học Công nghiệp TP.HCM (IUH)**, khóa 2021.
-- 📘 Đồ án tốt nghiệp: **"Mô hình IoT nhà thông minh trên nền tảng ESP32"**, mô hình hóa thiết bị theo chuẩn **IEC 61850**. Mình đang chuẩn bị bảo vệ vào tháng 12/2026.
+- 📘 Đồ án tốt nghiệp: **"Mô hình IoT nhà thông minh trên nền tảng ESP32"**, mô hình hóa thiết bị theo chuẩn **IEC 61850**. Mình đã bảo vệ vào tháng 12/2026.
 - 🎯 Định hướng: trở thành kỹ sư **Embedded / IoT / Smart Home**, đặc biệt là hệ sinh thái **Zigbee** và **Home Assistant**.
-- 🔧 Cách mình học: làm thật trên phần cứng thật. Từ mạch relay chạy điện lưới, cảm biến Zigbee tự viết firmware, tới một homelab nhỏ chạy 24/7 ở nhà.
+- 🔧 Cách mình học: làm thật trên phần cứng thật. Từ mạch relay chạy điện lưới, cảm biến Zigbee/Wifi tự viết firmware, tới một homelab nhỏ chạy 24/7 ở nhà.
 - 🌱 Đang tìm hiểu sâu hơn: **ESP-IDF**, **esp-zigbee-sdk** và cách một thiết bị Zigbee làm việc với coordinator.
 
 ---
@@ -52,7 +52,7 @@
 ![WSL](https://img.shields.io/badge/WSL-0078D4?style=flat-square)
 ![Self-hosting](https://img.shields.io/badge/Self--hosting-333333?style=flat-square)
 
-**Phần cứng (Hardware):** cảm biến · relay · mạch điện lưới 220VAC · hàn mạch trên perfboard
+**Phần cứng (Hardware):** cảm biến · relay · mạch điện lưới 220VAC · PCB desin
 
 **Công cụ (Tools)**
 
