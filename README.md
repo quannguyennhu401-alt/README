@@ -52,7 +52,7 @@
 ![WSL](https://img.shields.io/badge/WSL-0078D4?style=flat-square)
 ![Self-hosting](https://img.shields.io/badge/Self--hosting-333333?style=flat-square)
 
-**Phần cứng (Hardware):** cảm biến · relay · mạch điện lưới 220VAC · PCB desin
+**Phần cứng (Hardware):** cảm biến · relay · mạch điện lưới 220VAC · PCB design
 
 **Công cụ (Tools)**
 
