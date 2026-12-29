@@ -76,7 +76,7 @@
 | 5 | **NFC Door Lock** | Khóa cửa kiểm soát bằng thẻ NFC trên màn CYD (ESP32-2432S024R) + đầu đọc PN532. | [🔗](https://github.com/quannguyennhu401-alt/TODO-nfc-door-lock) |
 | 6 | **CC1101 Sub-GHz RF** | Phân tích tín hiệu RF 433MHz, phân biệt mã cố định (fixed) và mã nhảy (rolling code). | [🔗](https://github.com/quannguyennhu401-alt/TODO-cc1101-rf) |
 | 7 | **4-Channel Relay Control Board** | Mạch điều khiển 4 relay chạy điện lưới, tự thiết kế bộ nguồn 220VAC → 5VDC. | [🔗](https://github.com/quannguyennhu401-alt/TODO-relay-board) |
-| 8 | **Homelab** | Tự host Proxmox, AdGuard Home, Jellyfin trên máy HP t540. | [🔗](https://github.com/quannguyennhu401-alt/TODO-homelab) |
+| 8 | **Homelab** | Tự host Proxmox, AdGuard Home, Jellyfin ,Clouflare. | [🔗](https://github.com/quannguyennhu401-alt/TODO-homelab) |
 
 <!--
 ## 📊 GitHub Stats
@@ -96,7 +96,7 @@ Nếu muốn bật, xóa dấu comment ở dòng dưới (hoặc tự deploy b�
 - ✉️ Email: [quannguyennhu401@gmail.com](mailto:quannguyennhu401@gmail.com)
 - 📷 Instagram: [@wnaubl_2803](https://www.instagram.com/wnaubl_2803/)
 
-Mình luôn sẵn lòng trao đổi về smart home, Zigbee, ESP32 hay homelab. Cứ nhắn mình nhé! 🙌
+Mình luôn sẵn lòng trao đổi về smart home, Zigbee/Wifi/BLE, ESP32 hay homelab. Cứ nhắn mình nhé! 🙌
 
 ---
 
